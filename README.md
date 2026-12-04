@@ -8,6 +8,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=246A6D&center=true&vCenter=true&width=600&lines=BUILD.+DESIGN.+DEPLOY.;AI+%26+Machine+Learning+Enthusiast;Turning+Complex+Ideas+Into+Clean+Interfaces" alt="Typing SVG" />
 </p>
 
+<!-- LINKEDIN BADGE -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/afifa-naik/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
 ---
 
 ### 🏆 Achievements
@@ -26,28 +33,21 @@
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 
-<!-- Skill Icons (Python, Java, C, HTML, CSS + Git/Figma) -->
+<!-- Skill Icons (Python, Java, C, HTML, CSS, PyCharm, VS Code, Git, GitHub, Figma) -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,html,css,git,github,figma&perline=8" alt="Core Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,java,c,html,css,pycharm,vscode,git,github,figma&perline=10" alt="Tech Stack & IDEs" />
   </a>
 </p>
 
-<!-- Data & Python Libraries Badges (NumPy & Pandas) -->
+<!-- Libraries, DBMS & Design Badges (NumPy, Pandas, DBMS, Canva) -->
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-</p>
-
----
-
-### 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0D1117&title_color=38B2AC&icon_color=246A6D&text_color=E6EDF3&border_color=174C4F" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0D1117&title_color=38B2AC&text_color=E6EDF3&border_color=174C4F" height="165" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/DBMS-246A6D?style=for-the-badge&logo=databricks&logoColor=white" alt="DBMS" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </p>
 
 <!-- BOTTOM WAVING FOOTER -->
