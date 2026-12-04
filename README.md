@@ -1,6 +1,6 @@
-<!-- TOP WAVING GRADIENT BANNER -->
+<!-- CUSTOM BANNER (Upload your designed banner as ./assets/banner.png) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:174C4F,50:246A6D,100:38B2AC&height=210&section=header&text=YOUR%20NAME&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%E2%80%A2%20Cloud%20Practitioner%20%E2%80%A2%20UI%20%26%20Visual%20Designer&descSize=16&descAlignY=58&animation=fadeIn" alt="Header Banner" />
+  <img src="./assets/banner.png" width="100%" alt="Profile Banner" />
 </p>
 
 <!-- TYPING TAGLINE -->
@@ -8,59 +8,38 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=246A6D&center=true&vCenter=true&width=600&lines=BUILD.+DESIGN.+DEPLOY.;AI+%26+Machine+Learning+Enthusiast;Turning+Complex+Ideas+Into+Clean+Interfaces" alt="Typing SVG" />
 </p>
 
-<!-- OPTIONAL HERO ILLUSTRATION / BANNER IMAGE -->
-<!-- Upload your custom Figma/Canva banner to an 'assets' folder in this repo and uncomment below -->
-<!--
-<p align="center">
-  <img src="./assets/hero-banner.png" width="100%" alt="Hero Workspace" />
-</p>
--->
-
 ---
 
-### 🏆 Highlights & Milestones
+### 🏆 Achievements
 
-<!-- 3-Column Card Grid using custom PNG/SVG cards placed in ./assets/ -->
+<!-- 2-Column Centered Grid for your 2 Achievement Cards -->
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <img src="./assets/card-1.png" alt="Project Highlight" width="100%" />
+    <td align="center" width="50%">
+      <img src="./assets/achievement-1.png" alt="Top 30 in Hacktoon" width="100%" />
     </td>
-    <td align="center" width="33%">
-      <img src="./assets/card-2.png" alt="Cloud & AI Labs" width="100%" />
-    </td>
-    <td align="center" width="33%">
-      <img src="./assets/card-3.png" alt="Design & Content" width="100%" />
+    <td align="center" width="50%">
+      <img src="./assets/achievement-2.png" alt="Top 30 in Build vs Break" width="100%" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech Stack & Design Arsenal
+### 🛠️ Tech Stack
 
+<!-- Skill Icons (Python, Java, C, HTML, CSS + Git/Figma) -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,c,js,html,css,mysql,git,github,gcp,docker,linux,vscode,figma&perline=7" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,java,c,html,css,git,github,figma&perline=8" alt="Core Tech Stack" />
   </a>
 </p>
 
----
-
-### 📊 Core Focus Areas
-
-<!-- Upload a custom dark-mode progress card exported from Figma/Canva as ./assets/focus-bars.png -->
-<!--
+<!-- Data & Python Libraries Badges (NumPy & Pandas) -->
 <p align="center">
-  <img src="./assets/focus-bars.png" width="85%" alt="Focus Areas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
--->
-
-| Domain | Focus & Tools |
-| :--- | :--- |
-| **AI & Algorithms** | Python, State-Space Search, Data Structures, Gemini API, Vertex AI |
-| **Cloud & Backend** | Google Cloud (Cloud Run, Cloud SQL, Artifact Registry), Streamlit, DBMS |
-| **Design & Visuals** | Figma, Canva, UI/UX Layouts, Visual Systems, Educational Content |
 
 ---
 
